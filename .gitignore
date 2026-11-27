@@ -1,0 +1,16 @@
+# Exclude all raw evidence
+/evidence/*
+!/evidence/README.md
+
+# Sensitive files everywhere
+*.kdbx
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+*.bak
+
+# Temporary files
+*.tmp
+*.log
